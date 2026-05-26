@@ -1,0 +1,22 @@
+{
+  "result": "FAIL",
+  "script": "01-progress-piped-command-tab-scroll",
+  "version": "1.0.0",
+  "started_at": "2026-05-21 01:05:42",
+  "ended_at": "2026-05-21 01:05:42",
+  "settings": {
+    "windows_to_cycle": 4,
+    "batches_per_window": 40,
+    "scrolls_per_batch": 8,
+    "pause_between_batches": 1.0,
+    "long_pause_seconds": 6.0
+  },
+  "progress_command": "/Users/allisongattone/bin/onscreen_progress_bar",
+  "warnings": [],
+  "failed_checks": [
+    "Progress command missing or not executable: /Users/allisongattone/bin/onscreen_progress_bar. Build/install the tool from /Users/allisongattone/Developer/local-tools/onscreen_progress_bar first."
+  ],
+  "detail": "Progress command missing or not executable: /Users/allisongattone/bin/onscreen_progress_bar. Build/install the tool from /Users/allisongattone/Developer/local-tools/onscreen_progress_bar first.",
+  "summary_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/progress-piped-command-tab-summary.txt",
+  "log_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress-piped-command-tab.log"
+}

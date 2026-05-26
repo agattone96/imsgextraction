@@ -1,0 +1,58 @@
+RESULT: PASS
+Changes made: YES
+Project root: /Users/allisongattone/Developer/one-time-imessage-extraction
+
+Phase 0 status:
+- Existing project was inspected before creating files.
+- Existing files were not overwritten.
+- Differing existing files received .candidate-from-phase0-v2 copies only.
+- Phase 1 prep automation is included/verified.
+- Roadmap/runbook/resume docs are included/verified.
+
+Created:
+- candidate only, existing preserved: config/contacts.txt.candidate-from-phase0-v2
+- candidate only, existing preserved: config/prep_search_terms.txt.candidate-from-phase0-v2
+- candidate only, existing preserved: config/manual_handles_template.tsv.candidate-from-phase0-v2
+- candidate only, existing preserved: config/manual_handles.tsv.candidate-from-phase0-v2
+- doc: docs/ROADMAP.md
+- doc: docs/RUNBOOK.md
+- doc: docs/RESUME_STATE.md
+- candidate only, existing preserved: README_FIRST.txt.candidate-from-phase0-v2
+- script: scripts/01-prepare-messages-local-downloads.sh
+
+
+Skipped/already existed:
+- dir exists: config
+- dir exists: scripts
+- dir exists: docs
+- dir exists: reports/setup/logs
+- dir exists: reports/prep/logs
+- dir exists: reports/export/logs
+- dir exists: config
+- dir exists: config
+- dir exists: config
+- dir exists: config
+- dir exists: docs
+- dir exists: docs
+- dir exists: docs
+- dir exists: /Users/allisongattone/Developer/one-time-imessage-extraction
+- dir exists: scripts
+
+
+Warnings:
+- Existing config/contacts.txt differs; preserved it and wrote candidate file instead of overwriting.
+- Existing config/prep_search_terms.txt differs; preserved it and wrote candidate file instead of overwriting.
+- Existing config/manual_handles_template.tsv differs; preserved it and wrote candidate file instead of overwriting.
+- Existing config/manual_handles.tsv differs; preserved it and wrote candidate file instead of overwriting.
+- Existing README_FIRST.txt differs; preserved it and wrote candidate file instead of overwriting.
+
+
+Failed checks:
+- none
+
+Next command:
+cd /Users/allisongattone/Developer/one-time-imessage-extraction && ./scripts/01-prepare-messages-local-downloads.sh
+
+Log: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/logs/setup.log
+Progress log: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/logs/progress_tool.log
+Report JSON: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/setup_report.json

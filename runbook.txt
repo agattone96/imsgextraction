@@ -1,0 +1,22 @@
+One-time iMessage extraction runbook
+
+Project folder:
+/Users/allisongattone/Developer/one-time-imessage-extraction
+
+Phase 0:
+Create project folders, config files, and setup reports.
+
+Phase 1:
+Run Messages UI automation to open/search Troy and Shane threads and scroll them to the top so iCloud Messages has a chance to download locally.
+
+Phase 2:
+Run one-time export from a copied local Messages database.
+
+Config files:
+- config/contacts.txt
+- config/prep_search_terms.txt
+- config/manual_handles.tsv
+- config/manual_handles_template.tsv
+
+Important:
+The extraction can only include messages found locally on this Mac at run time for matched handles.

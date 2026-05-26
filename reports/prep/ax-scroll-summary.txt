@@ -1,0 +1,43 @@
+RESULT: PARTIAL
+Script: 01-scroll-open-messages-windows-ax 1.0.0
+Started: 2026-05-21 00:31:37
+Ended: 2026-05-21 00:32:09
+Project root: /Users/allisongattone/Developer/one-time-imessage-extraction
+
+What this did:
+- Checked Terminal/System Events Accessibility control.
+- Checked the progress bar tool.
+- Used currently open Messages windows already on screen.
+- Tried Accessibility scroll actions on each Messages window.
+- Did not read, copy, modify, or delete Messages data.
+
+Settings:
+- Batches per window: 60
+- Scroll actions per batch: 8
+- Pause between batches: 1 second(s)
+- Long pause every 10 batches: 6 second(s)
+
+Messages windows detected:
+4
+
+Progress bar status:
+not_confirmed
+
+Warnings:
+- Interrupted by user.
+
+Failed checks:
+
+Detail:
+Interrupted by user.
+
+Next:
+- If this worked, open any remaining Troy/Shane Messages windows and rerun it.
+- If the progress bar still does not appear, zip the progress tool with the command below and upload it:
+  cd /Users/allisongattone/Developer/local-tools && zip -r ~/Desktop/onscreen_progress_bar.zip onscreen_progress_bar
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/ax-scroll.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log

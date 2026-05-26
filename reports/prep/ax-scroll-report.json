@@ -1,0 +1,24 @@
+{
+  "result": "PARTIAL",
+  "script": "01-scroll-open-messages-windows-ax",
+  "version": "1.0.0",
+  "started_at": "2026-05-21 00:31:37",
+  "ended_at": "2026-05-21 00:32:09",
+  "project_root": "/Users/allisongattone/Developer/one-time-imessage-extraction",
+  "settings": {
+    "batches_per_window": 60,
+    "scroll_actions_per_batch": 8,
+    "pause_seconds": 1.0,
+    "long_pause_seconds": 6.0
+  },
+  "messages_windows_detected": 4,
+  "progress_bar_status": "not_confirmed",
+  "warnings": [
+    "Interrupted by user."
+  ],
+  "failed_checks": [],
+  "detail": "Interrupted by user.",
+  "summary_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/ax-scroll-summary.txt",
+  "log_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/ax-scroll.log",
+  "progress_log": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log"
+}

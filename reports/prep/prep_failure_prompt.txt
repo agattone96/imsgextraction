@@ -1,0 +1,32 @@
+Act as a senior macOS AppleScript/zsh UI automation repair engineer.
+
+Task:
+Repair Phase 1 Messages local-download preparation automation.
+
+Use only actual files/logs from this run.
+Do not guess.
+Do not read or modify Messages chat.db.
+
+Failure:
+Interrupted by user.
+
+Project root:
+/Users/allisongattone/Developer/one-time-imessage-extraction
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/prep.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log
+
+Summary:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/prep_summary.txt
+
+Requirements:
+- Keep this as a one-time personal local extraction project.
+- Preserve cleanup behavior.
+- Keep /Users/allisongattone/Developer/local-tools/onscreen_progress_bar integration non-fatal.
+- Do not overbuild into a reusable product.
+- Output a minimal corrected script.
+
+User corrections, additions, changes, or suggestions before proceeding:

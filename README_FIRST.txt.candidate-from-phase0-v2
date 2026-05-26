@@ -1,0 +1,31 @@
+# Phase 0 v2: One-Time iMessage Extraction Setup/Repair
+
+This package repairs and completes the setup foundation for:
+
+`/Users/allisongattone/Developer/one-time-imessage-extraction`
+
+It is built for a one-time personal local extraction of messages for:
+
+- Troy Burmeister
+- Shane Delaney
+
+## What this package includes
+
+- Phase 0 setup/repair script
+- Phase 1 Messages local-download prep automation
+- Roadmap
+- Runbook
+- Resume state doc
+- Config templates
+
+## What it does not do
+
+- Does not export messages
+- Does not read message content
+- Does not copy `chat.db`
+- Does not install network dependencies
+- Does not overwrite existing edited files
+
+## Important
+
+If an existing file differs from the package version, setup writes a `.candidate-from-phase0-v2` file and preserves the existing file.

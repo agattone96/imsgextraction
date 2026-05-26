@@ -1,0 +1,31 @@
+Act as a senior macOS zsh and AppleScript UI automation repair engineer.
+
+Task:
+Repair the progress-piped Command+Tab Messages scroll script.
+
+Failure:
+Progress command missing or not executable: /Users/allisongattone/bin/onscreen_progress_bar. Build/install the tool from /Users/allisongattone/Developer/local-tools/onscreen_progress_bar first.
+
+Project root:
+/Users/allisongattone/Developer/one-time-imessage-extraction
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress-piped-command-tab.log
+
+Progress command:
+/Users/allisongattone/bin/onscreen_progress_bar
+
+Progress source dir:
+/Users/allisongattone/Developer/local-tools/onscreen_progress_bar
+
+Requirements:
+- Use the stdin-driven progress bar correctly:
+  ( echo updates ) | onscreen_progress_bar "Title"
+- Use already-open Messages windows.
+- Use Command+Tab to return focus toward Messages.
+- Scroll upward with keyboard events.
+- Do not read, copy, modify, or delete Messages data.
+- Clean temporary files.
+- Output one corrected copy-paste-ready zsh script.
+
+User corrections, additions, changes, or suggestions before proceeding:

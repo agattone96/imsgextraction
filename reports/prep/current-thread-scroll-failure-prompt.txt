@@ -1,0 +1,29 @@
+Act as a senior macOS zsh and AppleScript UI automation repair engineer.
+
+Task:
+Repair the current open Messages conversation scroll-prep script.
+
+Failure:
+Scroll automation failed. Terminal may need Accessibility permission.
+
+Project root:
+/Users/allisongattone/Developer/one-time-imessage-extraction
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/current-thread-scroll.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log
+
+Requirements:
+- Keep this as a one-time personal prep helper.
+- The user manually opens the target Messages conversation before running.
+- The script should activate Messages, make it full screen/maximized best-effort, and scroll upward.
+- Do not read, modify, or delete Messages data.
+- Do not claim it can prove all iCloud Messages downloaded.
+- Use the local progress bar when available:
+  /Users/allisongattone/Developer/local-tools/onscreen_progress_bar
+- Clean temporary files after run.
+- Output a corrected copy-paste-ready zsh script.
+
+User corrections, additions, changes, or suggestions before proceeding:

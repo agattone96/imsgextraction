@@ -1,0 +1,31 @@
+Safe to paste into another LLM: YES
+Contains secrets: NO
+Contains local paths: YES
+Contains personal data: YES
+Contains project structure: YES
+
+Task attempted:
+Phase 0 setup for one-time personal iMessage extraction project.
+
+Result:
+PASS
+
+Project root:
+/Users/allisongattone/Developer/one-time-imessage-extraction
+
+Summary:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/setup_summary.txt
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/logs/setup.log
+
+Report JSON:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/setup_report.json
+
+What the next LLM should do:
+Use the setup report and log only. Do not infer that extraction has run.
+
+What the next LLM must not do:
+Do not read Messages database, modify Contacts/Messages, or create files outside the project folder.
+
+User corrections, additions, changes, or suggestions before proceeding:

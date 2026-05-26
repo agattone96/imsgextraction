@@ -1,0 +1,44 @@
+RESULT: PASS
+Script: 01-command-cycle-scroll-messages 1.0.0
+Started: 2026-05-21 00:43:29
+Ended: 2026-05-21 00:51:29
+
+What this did:
+- Activated Messages.
+- Used already-open Messages windows.
+- Cycled windows using Command + backtick.
+- Scrolled upward using Command + Up, Page Up, and Home keystrokes.
+- Used progress bar when callable.
+- Did not read, copy, modify, or delete Messages data.
+
+Settings:
+- Windows to cycle: 4
+- Batches per window: 40
+- Scrolls per batch: 8
+- Pause between batches: 1
+- Long pause every 10 batches: 6
+
+Progress bar status:
+called_successfully
+
+Warnings:
+- none
+
+Failed checks:
+- none
+
+Detail:
+Completed successfully.
+
+Next:
+If the visible Messages windows changed/loaded upward, rerun with more batches if needed:
+./scripts/01-command-cycle-scroll-messages.sh --windows 4 --batches 100
+
+If the progress bar still did not appear, upload this zip:
+cd /Users/allisongattone/Developer/local-tools && zip -r ~/Desktop/onscreen_progress_bar.zip onscreen_progress_bar
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/command-cycle-scroll.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log

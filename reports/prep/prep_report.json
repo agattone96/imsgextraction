@@ -1,0 +1,22 @@
+{
+  "result": "PARTIAL",
+  "phase": "1-prep-messages-local-downloads",
+  "project_root": "/Users/allisongattone/Developer/one-time-imessage-extraction",
+  "run_id": "20260521-001731",
+  "attempted_search_terms": [
+    "Troy Burmeister"
+  ],
+  "warnings": [
+    "Interrupted by user."
+  ],
+  "max_scroll_attempts": 180,
+  "scroll_pause_seconds": 1,
+  "load_pause_seconds": 3,
+  "log_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/prep.log",
+  "progress_log": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log",
+  "summary_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/prep_summary.txt",
+  "safe_to_paste_into_another_llm": "YES",
+  "contains_secrets": "NO",
+  "contains_local_paths": "YES",
+  "contains_personal_data": "YES"
+}

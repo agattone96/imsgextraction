@@ -1,0 +1,38 @@
+RESULT: FAIL
+Script: 01-progress-piped-command-tab-scroll 1.0.0
+Started: 2026-05-21 01:05:42
+Ended: 2026-05-21 01:05:42
+
+What this did:
+- Used the real stdin-driven onscreen_progress_bar pattern.
+- Activated Messages.
+- Used already-open Messages windows.
+- Used Command+Tab to return focus toward Messages after the progress bar opens.
+- Scrolled upward using Command+Up, Page Up, and Home keystrokes.
+- Did not read, copy, modify, or delete Messages data.
+
+Settings:
+- Windows to cycle: 4
+- Batches per window: 40
+- Scrolls per batch: 8
+- Pause between batches: 1
+- Long pause every 10 batches: 6
+
+Progress command:
+/Users/allisongattone/bin/onscreen_progress_bar
+
+Warnings:
+- none
+
+Failed checks:
+- Progress command missing or not executable: /Users/allisongattone/bin/onscreen_progress_bar. Build/install the tool from /Users/allisongattone/Developer/local-tools/onscreen_progress_bar first.
+
+Detail:
+Progress command missing or not executable: /Users/allisongattone/bin/onscreen_progress_bar. Build/install the tool from /Users/allisongattone/Developer/local-tools/onscreen_progress_bar first.
+
+Next:
+If Messages moved upward/loaded older content, rerun with more batches if needed:
+./scripts/01-progress-piped-command-tab-scroll.sh --windows 4 --batches 100
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress-piped-command-tab.log

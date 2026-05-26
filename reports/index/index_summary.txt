@@ -1,0 +1,43 @@
+RESULT: PARTIAL
+Script: index-local-imessages 1.0.0
+Changes made: YES
+Project root: /Users/allisongattone/Developer/one-time-imessage-extraction
+
+What this script did:
+- Checked local Messages folder access.
+- Checked local chat.db readability.
+- Checked Spotlight status.
+- Attempted to enable Spotlight indexing for the home volume.
+- Ran mdimport against ~/Library/Messages.
+- Opened Messages.
+
+Important limitation:
+This does not force iCloud Messages to download every message.
+It only nudges macOS to index locally available Messages files.
+
+Messages folder:
+/Users/allisongattone/Library/Messages
+
+chat.db:
+/Users/allisongattone/Library/Messages/chat.db
+
+Warnings:
+- mdutil could not enable indexing for home volume. This may require permissions or may already be managed by macOS.
+
+Failed checks:
+- none
+
+Detail:
+Completed with warnings.
+
+Next manual step if export still looks incomplete:
+Open Messages, search Troy Burmeister and Shane Delaney, open every matching thread, and scroll each conversation all the way to the top.
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/index/logs/index.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/index/logs/progress_tool.log
+
+Report JSON:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/index/index_report.json

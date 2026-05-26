@@ -1,0 +1,40 @@
+RESULT: FAIL
+Phase: Current open Messages conversation local-load scroll
+Started: 2026-05-21 00:23:56
+Ended: 2026-05-21 00:24:05
+Project root: /Users/allisongattone/Developer/one-time-imessage-extraction
+
+What this script did:
+- Activated Messages.
+- Tried to make Messages full screen/maximized.
+- Scrolled upward in the currently open conversation.
+- Paused between scrolls to give iCloud Messages time to load older content.
+
+Important limitation:
+This script cannot prove every iCloud message downloaded.
+It only automates scrolling the currently open conversation upward.
+
+Scroll settings:
+- Max scroll attempts: 300
+- Pause between scrolls: 1 second(s)
+- Initial load pause: 3 second(s)
+
+Warnings:
+- none
+
+Failed checks:
+- Scroll automation failed. Terminal may need Accessibility permission.
+
+Detail:
+Scroll automation failed. Terminal may need Accessibility permission.
+
+Next:
+Open the next Troy/Shane conversation manually, then rerun this same script.
+
+After all relevant conversations have been scrolled to the top, run the extraction/export phase.
+
+Log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/current-thread-scroll.log
+
+Progress log:
+/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log

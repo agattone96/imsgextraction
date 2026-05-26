@@ -1,0 +1,38 @@
+RESULT: PARTIAL
+Phase: 1 — Messages local-download preparation automation
+Project root: /Users/allisongattone/Developer/one-time-imessage-extraction
+
+What happened:
+- Messages was opened by UI automation.
+- The configured search terms were attempted.
+- The script used repeated upward scroll events to encourage iCloud Messages to load locally.
+
+Important limitation:
+This script cannot prove iCloud downloaded every message. It is a best-effort automation of the manual prep step.
+
+Search terms attempted:
+- Troy Burmeister
+
+
+Scroll settings:
+- Max scroll attempts per term: 180
+- Pause between scrolls: 1 second(s)
+- Load pause after opening/searching: 3 second(s)
+
+Warnings:
+- Interrupted by user.
+
+
+Manual fallback if results look incomplete:
+1. Open Messages.
+2. Search Troy Burmeister, Troy, Burmeister, Shane Delaney, Shane, Delaney, plus any old known numbers/emails.
+3. Open every conversation that appears to belong to either person.
+4. Scroll each one all the way to the top and wait until older messages stop loading.
+5. Then run Phase 2 export.
+
+Next phase:
+Phase 2 export script: scripts/02-export-messages.sh (not included in Phase 0/1 package yet).
+
+Log: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/prep.log
+Progress log: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log
+Report JSON: /Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/prep_report.json

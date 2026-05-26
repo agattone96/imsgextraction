@@ -1,0 +1,50 @@
+{
+  "result": "PASS",
+  "changes_made": "YES",
+  "project_root": "/Users/allisongattone/Developer/one-time-imessage-extraction",
+  "run_id": "20260521-001703",
+  "created": [
+    "candidate only, existing preserved: config/contacts.txt.candidate-from-phase0-v2",
+    "candidate only, existing preserved: config/prep_search_terms.txt.candidate-from-phase0-v2",
+    "candidate only, existing preserved: config/manual_handles_template.tsv.candidate-from-phase0-v2",
+    "candidate only, existing preserved: config/manual_handles.tsv.candidate-from-phase0-v2",
+    "doc: docs/ROADMAP.md",
+    "doc: docs/RUNBOOK.md",
+    "doc: docs/RESUME_STATE.md",
+    "candidate only, existing preserved: README_FIRST.txt.candidate-from-phase0-v2",
+    "script: scripts/01-prepare-messages-local-downloads.sh"
+  ],
+  "skipped": [
+    "dir exists: config",
+    "dir exists: scripts",
+    "dir exists: docs",
+    "dir exists: reports/setup/logs",
+    "dir exists: reports/prep/logs",
+    "dir exists: reports/export/logs",
+    "dir exists: config",
+    "dir exists: config",
+    "dir exists: config",
+    "dir exists: config",
+    "dir exists: docs",
+    "dir exists: docs",
+    "dir exists: docs",
+    "dir exists: /Users/allisongattone/Developer/one-time-imessage-extraction",
+    "dir exists: scripts"
+  ],
+  "updated": [],
+  "warnings": [
+    "Existing config/contacts.txt differs; preserved it and wrote candidate file instead of overwriting.",
+    "Existing config/prep_search_terms.txt differs; preserved it and wrote candidate file instead of overwriting.",
+    "Existing config/manual_handles_template.tsv differs; preserved it and wrote candidate file instead of overwriting.",
+    "Existing config/manual_handles.tsv differs; preserved it and wrote candidate file instead of overwriting.",
+    "Existing README_FIRST.txt differs; preserved it and wrote candidate file instead of overwriting."
+  ],
+  "failed_checks": [],
+  "next_command": "cd /Users/allisongattone/Developer/one-time-imessage-extraction && ./scripts/01-prepare-messages-local-downloads.sh",
+  "log_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/logs/setup.log",
+  "progress_log": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/setup/logs/progress_tool.log",
+  "safe_to_paste_into_another_llm": "YES",
+  "contains_secrets": "NO",
+  "contains_local_paths": "YES",
+  "contains_personal_data": "NO"
+}

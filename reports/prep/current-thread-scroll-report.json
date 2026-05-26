@@ -1,0 +1,19 @@
+{
+  "result": "FAIL",
+  "script": "01-scroll-current-message-to-top",
+  "version": "1.0.0",
+  "started_at": "2026-05-21 00:23:56",
+  "ended_at": "2026-05-21 00:24:05",
+  "project_root": "/Users/allisongattone/Developer/one-time-imessage-extraction",
+  "max_scrolls": 300,
+  "scroll_pause_seconds": 1,
+  "load_pause_seconds": 3,
+  "warnings": [],
+  "failed_checks": [
+    "Scroll automation failed. Terminal may need Accessibility permission."
+  ],
+  "summary_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/current-thread-scroll-summary.txt",
+  "log_file": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/current-thread-scroll.log",
+  "progress_log": "/Users/allisongattone/Developer/one-time-imessage-extraction/reports/prep/logs/progress_tool.log",
+  "limitation": "Best-effort UI automation only. Cannot prove every iCloud message downloaded."
+}
